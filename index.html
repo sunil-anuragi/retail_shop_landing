@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retail Billing: GST billing software for shops</title>
+<meta name="description" content="GST billing, stock, khata and day reports for Indian retail shops. Bill from a phone or a browser, and keep billing when the internet stops.">
+<meta property="og:title" content="Retail Billing: GST billing software for shops">
+<meta property="og:description" content="Bill from a phone or a browser, and keep billing when the internet stops.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#5828a3">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" class="sprites" aria-hidden="true">
+  <symbol id="p0" viewBox="0 0 48 48"><path fill="#e2a33c" d="M11 9h26l2 34H9z"/><path fill="#c98722" d="M31 9h6l2 34h-6z"/><path fill="#fff4d8" d="M10.500 20h27l.9 14H9.600z"/><path fill="none" stroke="#c98722" stroke-width="2" stroke-linecap="round" d="M24 32V22m0 4-4-3m4 3 4-3m-4 8-4-3m4 3 4-3"/><path fill="#fff4d8" d="M12 5h24l1 4H11z"/></symbol>
+  <symbol id="p1" viewBox="0 0 48 48"><path fill="#f7d24a" d="m4 20 28-6 12 7-28 7z"/><path fill="#e0342f" d="M4 20l12 8v13L4 33z"/><path fill="#fff" d="m16 28 28-7v13l-28 7z"/><path fill="#e0342f" d="m16 33 28-7v4l-28 7z"/></symbol>
+  <symbol id="p2" viewBox="0 0 48 48"><path fill="#f2b632" d="M8 24C10 12 38 12 40 24z"/><g fill="#d9951b"><circle cx="17" cy="20" r="2"/><circle cx="25" cy="17.500" r="2"/><circle cx="32" cy="21" r="2"/><circle cx="23" cy="22" r="1.600"/></g><path fill="#b9c3cf" d="M5 24h38c0 10-7 16-13 17H18C12 40 5 34 5 24z"/><path fill="#8f9cab" d="M33 24h10c0 10-7 16-13 17h-5c5-3 8-9 8-17z"/></symbol>
+  <symbol id="p3" viewBox="0 0 48 48"><path fill="#e8452c" d="M7 11l3-2 3 2 3-2 3 2 3-2 3 2 3-2 3 2 3-2 3 2 4-2v30l-4 2-3-2-3 2-3-2-3 2-3-2-3 2-3-2-3 2-3-2-3 2z"/><circle cx="24" cy="25" r="10" fill="#ffd95c"/><path fill="none" stroke="#c97a12" stroke-width="2" stroke-linecap="round" d="M17 23c3-3 4 3 7 0s4 3 7 0M17 28c3-3 4 3 7 0s4 3 7 0"/></symbol>
+  <symbol id="p4" viewBox="0 0 48 48"><path fill="#2478d4" d="M10 8h24v35H10z"/><path fill="#17549b" d="m34 8 6 4v31h-6z"/><circle cx="22" cy="24" r="9" fill="#fff"/><path fill="#2478d4" d="M22 18c3 4 4.500 6 4.500 8a4.500 4.500 0 0 1-9 0c0-2 1.500-4 4.500-8z"/><path fill="#ffd95c" d="M10 36h24v4H10z"/></symbol>
+  <symbol id="p5" viewBox="0 0 48 48"><path fill="#f4c430" d="M3 15h42v20H3z"/><path fill="#d39c12" d="M3 15h4v20H3zm38 0h4v20h-4z"/><rect x="13" y="18" width="22" height="14" rx="3" fill="#c5833a"/><g fill="#8f5a22"><circle cx="18" cy="22" r="1.300"/><circle cx="24" cy="22" r="1.300"/><circle cx="30" cy="22" r="1.300"/><circle cx="18" cy="28" r="1.300"/><circle cx="24" cy="28" r="1.300"/><circle cx="30" cy="28" r="1.300"/></g></symbol>
+</svg>
+
+<header class="top band">
+  <a class="logo" href="#main"><img src="assets/logo/logo-on-purple.svg" alt="Retail Billing" width="171" height="40"></a>
+  <nav id="nav" aria-label="Main">
+    <a href="#features">Features</a>
+    <a href="#offline">Offline</a>
+    <a href="#gst">GST</a>
+    <a href="#questions">Questions</a>
+    <a id="login" hidden>Sign in</a>
+  </nav>
+  <a class="btn small" href="#demo">Ask for a demo</a>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+</header>
+
+<main id="main">
+  <section class="hero band">
+    <div class="pitch">
+      <h1>GST billing for your shop counter</h1>
+      <p>Scan the item, take the payment, hand over the bill. Stock, khata and GST totals update from the same sale.</p>
+      <div class="row">
+        <a class="btn" href="#demo">Ask for a demo</a>
+        <a class="btn line" href="#features">See what it does</a>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="phone">
+        <div class="screen">
+          <p class="app"><b>New bill</b><span>Counter A</span></p>
+          <div id="items" role="group" aria-label="Tap an item to bill it"></div>
+          <fieldset id="tenders"><legend>Paid by</legend></fieldset>
+          <button id="clear" type="button">Start a new bill</button>
+        </div>
+      </div>
+      <div class="printer">
+        <div class="feed">
+          <div class="paper" id="paper">
+            <p class="shop">Sample Kirana Store</p>
+            <div class="pair dash"><span>Bill</span><b>KR-A26-000124</b></div>
+            <ul id="lines"></ul>
+            <div id="sums" class="dash"></div>
+            <div class="total dash"><span>Total</span><strong id="total" aria-hidden="true"></strong><span id="say" class="sr" aria-live="polite"></span></div>
+            <p class="paid">Paid by <span id="paid"></span></p>
+          </div>
+        </div>
+        <div class="body" aria-hidden="true"><i></i></div>
+      </div>
+    </div>
+    <p class="note">Tap a product to bill it. Sample shop, items and prices.</p>
+  </section>
+
+  <section id="features" class="band">
+    <h2>One sale updates the whole shop</h2>
+    <div class="story">
+      <article class="step on">
+        <div class="say"><h3>Scan the items</h3><p>Use the phone camera as a barcode scanner, or type a product name.</p></div>
+        <div class="show scan" aria-hidden="true">
+          <svg viewBox="0 0 320 150" id="bars"></svg><i class="beam"></i>
+          <p class="entry"><span><svg><use href="#p0"/></svg>Wheat atta 5 kg</span><b>₹265.00</b></p>
+        </div>
+      </article>
+      <article class="step">
+        <div class="say"><h3>Stock comes down</h3><p>Every sale, purchase and return moves stock. You get an alert at the reorder level you set.</p></div>
+        <div class="show" aria-hidden="true">
+          <p class="entry"><span><svg><use href="#p0"/></svg>Wheat atta 5 kg</span><b><s>24</s> 23</b></p>
+          <p class="entry"><span><svg><use href="#p2"/></svg>Toor dal, loose</span><b><s>18.000</s> 17.250 kg</b></p>
+          <p class="entry"><span><svg><use href="#p4"/></svg>Detergent 1 kg</span><b><s>9</s> 8</b></p>
+          <p class="flag">Detergent has reached its reorder level of 8</p>
+        </div>
+      </article>
+      <article class="step">
+        <div class="say"><h3>Khata stays right</h3><p>Sell on credit up to each customer’s limit. Dues, payments and the full ledger are kept for you.</p></div>
+        <div class="show" aria-hidden="true">
+          <p class="entry"><span>Earlier due</span><b>₹1,200.00</b></p>
+          <p class="entry"><span>This bill on credit</span><b>₹535.00</b></p>
+          <p class="entry big"><span>Due now</span><b>₹1,735.00</b></p>
+          <div class="meter"><i style="width:57.800%"></i></div>
+          <p class="entry quiet"><span>Credit limit</span><b>₹3,000.00</b></p>
+        </div>
+      </article>
+      <article class="step">
+        <div class="say"><h3>GST is already worked out</h3><p>Taxable value, CGST and SGST from each bill add up to your monthly summary.</p></div>
+        <div class="show" aria-hidden="true">
+          <p class="entry"><span>0% on ₹120.00</span><b>₹0.00</b></p>
+          <p class="entry"><span>5% on ₹252.38</span><b>₹12.62</b></p>
+          <p class="entry"><span>18% on ₹127.12</span><b>₹22.88</b></p>
+          <p class="entry big"><span>GST on this bill</span><b>₹35.50</b></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="more" class="band">
+    <h2>Made for a busy counter</h2>
+    <div class="bento">
+      <article class="w2 purple"><div><h3>Split payments</h3><p>Record cash, UPI, card and credit, together on one bill if needed.</p></div>
+        <div class="split" aria-hidden="true"><span style="flex:300">Cash<b>₹300</b></span><span style="flex:235">UPI<b>₹235</b></span></div></article>
+      <article class="gold"><div><h3>Loose items by weight</h3><p>Bill part of a kilo as easily as a packet.</p></div>
+        <p class="scale" aria-hidden="true">0.350<small>kg</small></p></article>
+      <article><div><h3>Hold a bill</h3><p>Serve the next customer, then pick it up again.</p></div>
+        <div class="held" aria-hidden="true"><span>3 items<b>₹410</b></span><span>5 items<b>₹760</b></span></div></article>
+      <article><div><h3>Print or share</h3><p>58 mm and 80 mm thermal rolls, or a PDF.</p></div>
+        <div class="rolls" aria-hidden="true"><span>58</span><span>80</span></div></article>
+      <article><div><h3>Purchases and suppliers</h3><p>Enter supplier bills, track what you owe and keep costs current.</p></div></article>
+      <article class="w2 tint"><div><h3>Reports and cash drawer</h3><p>Sales, estimated profit, stock value and top products. Open and close shifts, and record expenses.</p></div>
+        <div class="week" aria-hidden="true"><i style="height:46%"></i><i style="height:58%"></i><i style="height:41%"></i><i style="height:66%"></i><i style="height:72%"></i><i style="height:100%"></i><i style="height:84%"></i></div></article>
+    </div>
+    <p class="fine">Figures shown are samples.</p>
+  </section>
+
+  <section id="offline" class="band">
+    <div class="two">
+      <div>
+        <h2>Internet gone? Keep billing.</h2>
+        <p>The phone app saves each bill on the device and sends it when the connection returns. A bill that is sent twice is still counted once.</p>
+        <p>Credit sales need a connection, because the customer’s latest due has to be checked first.</p>
+      </div>
+      <div class="sync">
+        <div class="bar">
+          <button id="net" type="button" role="switch" aria-checked="false"><i></i><span>Internet</span></button>
+          <button id="make" class="btn dark small" type="button">Make a bill</button>
+        </div>
+        <ul id="queue"></ul>
+        <p id="state" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gst" class="band">
+    <h2>GST totals ready for your accountant</h2>
+    <p class="lead">Prices can include GST. Each bill works out the taxable value, CGST and SGST, or IGST for a customer in another state.</p>
+    <div class="two wide">
+      <table>
+        <caption>Rate-wise summary, sample month</caption>
+        <thead><tr><th scope="col">Rate</th><th scope="col">Taxable</th><th scope="col">CGST</th><th scope="col">SGST</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">0%</th><td>₹8,500</td><td>₹0</td><td>₹0</td></tr>
+          <tr><th scope="row">5%</th><td>₹40,000</td><td>₹1,000</td><td>₹1,000</td></tr>
+          <tr><th scope="row">18%</th><td>₹12,000</td><td>₹1,080</td><td>₹1,080</td></tr>
+        </tbody>
+        <tfoot><tr><th scope="row">Total</th><td>₹60,500</td><td>₹2,080</td><td>₹2,080</td></tr></tfoot>
+      </table>
+      <div>
+        <h3>What you get each month</h3>
+        <ul class="plain">
+          <li>B2B invoices with customer GSTIN</li>
+          <li>B2C summary by rate</li>
+          <li>HSN summary</li>
+          <li>CSV export for the owner</li>
+        </ul>
+        <p>These are summaries. The software does not file returns or create e-invoices or e-way bills.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="staff" class="band">
+    <h2>Staff see only what their job needs</h2>
+    <div class="roles">
+      <div><h3>Cashier</h3><p>Bills, customers, past sales and their own shift. Discounts above the limit you set need a manager’s PIN.</p></div>
+      <div><h3>Manager</h3><p>Everything a cashier does, plus stock, purchases, suppliers, expenses, returns and reports.</p></div>
+      <div><h3>Owner</h3><p>Everything, plus shop settings, GST export and an audit log that shows if a past entry was altered.</p></div>
+    </div>
+  </section>
+
+  <section id="questions" class="band">
+    <h2>Questions shop owners ask</h2>
+    <div class="faq">
+      <details open><summary>What do I need to run it?</summary><p>A phone for the billing app, or a computer with a browser. Stock, purchases, GST and settings are managed in the browser.</p></details>
+      <details><summary>Does it take UPI payments for me?</summary><p>It records that a bill was paid by UPI. The money goes straight to your own UPI account, so check it has arrived before you hand over the goods.</p></details>
+      <details><summary>Can a customer return something?</summary><p>Yes. A manager or owner opens the original bill and records the return, with a credit note.</p></details>
+      <details><summary>Can I run more than one counter?</summary><p>Yes. Each counter has its own invoice numbers, so two counters never use the same one.</p></details>
+      <details><summary>What does it cost?</summary><p>Tell us about your shop in the form below and we will share the price.</p></details>
+    </div>
+  </section>
+
+  <section id="demo" class="band">
+    <div class="two">
+      <div>
+        <h2>See it with your own products</h2>
+        <p>Tell us what you sell and how many counters you have. We’ll show you a bill the way your shop would make it.</p>
+        <p id="direct"></p>
+      </div>
+      <form id="form">
+        <label for="name">Your name</label>
+        <input id="name" name="name" autocomplete="name" required maxlength="80">
+        <label for="shop">Shop name and city</label>
+        <input id="shop" name="shop" required maxlength="120">
+        <label for="phone">Phone number</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" required pattern="[0-9+ \-]{10,16}" title="A phone number with at least 10 digits">
+        <label for="msg">What do you sell? (optional)</label>
+        <textarea id="msg" name="msg" rows="3" maxlength="500"></textarea>
+        <button class="btn" id="send">Send request</button>
+        <p id="sent" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="band">
+  <img src="assets/logo/logo-on-purple.svg" alt="Retail Billing" width="171" height="40" loading="lazy">
+  <div><a href="#features">Features</a><a href="#offline">Offline</a><a href="#gst">GST</a><a href="#questions">Questions</a><a href="#main">Back to top</a></div>
+  <span>© <span id="year">2026</span> Retail Billing</span>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>
