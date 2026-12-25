@@ -1,0 +1,37 @@
+/* Same colours as retail_shop/lib/util/app_constant.dart */
+:root{
+  color-scheme:light;
+  --brand:#5828a3;--deep:#25143f;--tint:#efe8fa;--gold:#f2b632;
+  --ink:#1c1427;--soft:#625a70;--rule:#e1dde9;--ok:#1c6b43;--wait:#7a4b00;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 var(--font-jakarta),system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(56px,7vw,100px) max(5vw,16px,calc((100vw - 1240px)/2))}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+h1,h2{font-weight:800;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(38px,4.6vw,60px)}
+h2{font-size:clamp(30px,3.4vw,44px);max-width:20ch}
+h3{font-size:20px;font-weight:800}
+p{max-width:62ch}
+ul{padding:0;list-style:none}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+#offline :focus-visible,#questions :focus-visible,.phone :focus-visible,.paper :focus-visible{outline-color:var(--deep)}
+[hidden]{display:none!important}
+#menu{display:none;width:44px;height:44px;padding:0;border:0;border-radius:12px;background:#6c3dba}
+#menu i{display:block;width:20px;height:2.500px;margin:6px auto;border-radius:2px;background:#fff;transition:transform .2s}
+#menu[aria-expanded=true] i:first-child{transform:translateY(4.250px) rotate(45deg)}
+#menu[aria-expanded=true] i:last-child{transform:translateY(-4.250px) rotate(-45deg)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:9;background:#fff;padding:10px 16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:2px solid var(--gold);border-radius:12px;background:var(--gold);color:var(--deep);font-weight:800;text-decoration:none}
+.btn:hover{background:#ffc94f;border-color:#ffc94f}
+.btn.line{background:none;color:#fff;border-color:#a98bd6}
+.btn.line:hover{border-color:#fff}
+.btn.dark{background:var(--deep);border-color:var(--deep);color:#fff}
+.btn.small{min-height:44px;padding:0 18px;font-size:15px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,88px)}

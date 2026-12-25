@@ -1,0 +1,31 @@
+@media(max-width:1180px){
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .pitch{max-width:660px;padding:16px 0 40px}
+  .stage{justify-content:center}
+  .hero .note{place-items:center}
+  .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:860px){
+  #menu{display:block}
+  nav{position:absolute;inset:100% 0 auto;display:none;gap:0;padding:4px 5vw 16px;background:var(--brand);font-size:18px}
+  nav.open{display:grid}
+  nav a{padding:13px 0;border-top:1px solid #7b52bd}
+  .two,.wide,.roles,#questions{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:680px){
+  .top{gap:10px}
+  .top .btn{flex:none;padding:0 14px;white-space:nowrap}
+  .stage{grid-template-columns:minmax(0,340px);gap:36px}
+  .feed{min-height:0}
+  .qty button{width:40px;height:40px}
+  .step{grid-template-columns:minmax(0,1fr);gap:16px}
+  .show{min-height:0}
+  .entry{font-size:16px}
+  th,td{padding-inline:4px}
+}
+@media(max-width:520px){
+  .bento{grid-template-columns:minmax(0,1fr)}
+  .bento .w2{grid-column:auto}
+  .bento article{min-height:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

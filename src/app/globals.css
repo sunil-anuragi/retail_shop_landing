@@ -1,0 +1,13 @@
+@import "../styles/base.css";
+@import "../styles/header.css";
+@import "../styles/hero.css";
+@import "../styles/features.css";
+@import "../styles/more.css";
+@import "../styles/offline.css";
+@import "../styles/gst.css";
+@import "../styles/staff.css";
+@import "../styles/questions.css";
+@import "../styles/demo.css";
+@import "../styles/footer.css";
+/* Last: it overrides the files above on small screens. */
+@import "../styles/responsive.css";

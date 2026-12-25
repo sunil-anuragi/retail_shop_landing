@@ -1,0 +1,5 @@
+#questions{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:32px clamp(32px,6vw,88px)}
+details{border-bottom:1px solid var(--rule)}
+summary{padding:18px 0;font-size:18px;font-weight:800;cursor:pointer}
+summary:hover{color:var(--brand)}
+details p{padding-bottom:22px;color:var(--soft)}

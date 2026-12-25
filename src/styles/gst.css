@@ -1,0 +1,11 @@
+.lead{margin-top:18px;font-size:19px;color:var(--soft)}
+.wide{grid-template-columns:minmax(0,3fr) minmax(0,2fr);margin-top:44px}
+table{width:100%;border-collapse:collapse;font-size:clamp(14px,1.7vw,19px)}
+caption{padding-bottom:12px;text-align:left;font-size:15px;color:var(--soft)}
+th,td{padding:15px 8px;border-bottom:1px solid var(--rule);text-align:right;font-weight:400}
+th:first-child{padding-left:0;text-align:left;font-weight:800}
+thead th{font-size:15px;font-weight:600;color:var(--soft)}
+tfoot :is(th,td){border-top:3px solid var(--brand);border-bottom:0;font-weight:800;color:var(--brand)}
+.plain{margin:14px 0 20px}
+.plain li{padding:9px 0;border-bottom:1px solid var(--rule);font-weight:600}
+.plain+p{color:var(--soft);font-size:16px}

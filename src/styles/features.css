@@ -1,0 +1,29 @@
+#features h2,#more h2{max-width:none}
+.story{display:grid;gap:36px;margin-top:40px}
+.step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.say h3{font-size:24px;line-height:1.25}
+.say p{margin-top:6px;color:var(--soft)}
+.show{position:relative;display:grid;align-content:center;min-height:320px;padding:clamp(20px,3vw,40px);border-radius:24px;background:var(--brand);color:#fff}
+.entry{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #7b52bd;font-size:18px;font-variant-numeric:tabular-nums;max-width:none}
+.entry span{display:flex;align-items:center;gap:12px}
+.entry b{text-align:right}
+.entry svg{flex:none;width:40px;height:40px}
+.entry s{font-weight:400;color:#d3c1ef;margin-right:8px}
+.entry.big{border:0;font-size:clamp(22px,2.400vw,30px);font-weight:800}
+.entry.quiet{border:0;font-size:16px}
+.flag{margin-top:18px;padding:12px 16px;border-radius:12px;background:var(--gold);color:var(--deep);font-weight:800;font-size:16px;max-width:none}
+.meter{height:14px;border-radius:7px;background:#3d1a78;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:7px;background:var(--gold);transform-origin:left}
+.scan #bars{display:block;width:min(100%,340px);margin:0 auto 18px;padding:14px 10px;border-radius:14px;background:#fff;fill:var(--deep)}
+.scan .entry{border:0}
+.beam{position:absolute;left:12%;right:12%;top:34%;height:4px;border-radius:2px;background:#ff4d3d}
+/* set by motion.js on wide screens: text on the left, one picture at a time on the right */
+.pinned{padding-block:36px}
+.pinned .story{grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:repeat(4,auto);gap:0 clamp(32px,6vw,88px);margin-top:26px}
+.pinned .step{display:contents}
+.pinned .say{padding:13px 0 13px 22px;border-left:4px solid var(--rule);transition:border-color .3s}
+.pinned .say h3{color:var(--soft);transition:color .3s}
+.pinned .on .say{border-color:var(--brand)}
+.pinned .on .say h3{color:var(--brand)}
+.pinned .show{grid-area:1/2/-1/3;opacity:0;visibility:hidden;transform:translateY(18px);transition:opacity .35s,transform .35s,visibility .35s}
+.pinned .on .show{opacity:1;visibility:visible;transform:none}
